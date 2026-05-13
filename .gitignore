@@ -21,3 +21,54 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
+# =========================
+# DEPENDANCES
+# =========================
+node_modules/
+
+# =========================
+# BUILD
+# =========================
+dist/
+build/
+
+# =========================
+# ENVIRONNEMENT (TRÈS IMPORTANT)
+# =========================
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# =========================
+# LOGS
+# =========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# SYSTEM
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# VITE / CACHE
+# =========================
+.vite/
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# SUPABASE (si tu as fichiers locaux sensibles)
+# =========================
+supabase/.temp/
+supabase/.env
+node_modules
